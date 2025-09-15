@@ -9,8 +9,7 @@ Key risk factors for cardiovascular diseases include:
 *   High blood cholesterol
 *   Diabetes
 *   Smoking
-*   Obesity
-*   Physical inactivity
+*   Obesity\n*   Physical inactivity
 *   Unhealthy diet
 
 ## Diagnosis
@@ -26,3 +25,6 @@ Prevention of CVDs focuses on managing risk factors through:
 *   Avoiding tobacco use
 *   Managing blood pressure and cholesterol levels
 *   Controlling diabetes
+
+## Recent Hypertension Guidelines
+Recent guidelines emphasize personalized treatment approaches, with a strong focus on early intervention and lifestyle modifications. For individuals with Stage 1 hypertension, lifestyle changes are recommended as a first-line treatment. Pharmacological interventions are advised for those with Stage 1 hypertension and a high risk of cardiovascular disease, or for all individuals with Stage 2 hypertension. New recommendations also highlight the importance of home blood pressure monitoring and the use of telehealth for better patient management and adherence to treatment plans.
